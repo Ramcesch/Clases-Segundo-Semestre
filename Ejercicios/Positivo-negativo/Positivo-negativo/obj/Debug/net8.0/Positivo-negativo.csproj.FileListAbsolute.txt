@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\bin\Debug\net8.0\Positivo-negativo.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\bin\Debug\net8.0\Positivo-negativo.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\bin\Debug\net8.0\Positivo-negativo.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\bin\Debug\net8.0\Positivo-negativo.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\bin\Debug\net8.0\Positivo-negativo.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\refint\Positivo-negativo.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\Positivo-negativo.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Positivo-negativo\Positivo-negativo\obj\Debug\net8.0\ref\Positivo-negativo.dll

@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\bin\Debug\net8.0\Menu-de-opciones.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\bin\Debug\net8.0\Menu-de-opciones.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\bin\Debug\net8.0\Menu-de-opciones.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\bin\Debug\net8.0\Menu-de-opciones.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\bin\Debug\net8.0\Menu-de-opciones.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\refint\Menu-de-opciones.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\Menu-de-opciones.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Menu-de-opciones\Menu-de-opciones\obj\Debug\net8.0\ref\Menu-de-opciones.dll

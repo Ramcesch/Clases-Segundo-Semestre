@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\bin\Debug\net8.0\Promedio-Calificaciones.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\bin\Debug\net8.0\Promedio-Calificaciones.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\bin\Debug\net8.0\Promedio-Calificaciones.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\bin\Debug\net8.0\Promedio-Calificaciones.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\bin\Debug\net8.0\Promedio-Calificaciones.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\refint\Promedio-Calificaciones.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\Promedio-Calificaciones.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Promedio-Calificaciones\Promedio-Calificaciones\obj\Debug\net8.0\ref\Promedio-Calificaciones.dll

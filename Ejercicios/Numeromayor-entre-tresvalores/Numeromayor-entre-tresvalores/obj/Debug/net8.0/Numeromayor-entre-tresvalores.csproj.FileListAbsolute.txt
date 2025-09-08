@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\bin\Debug\net8.0\Numeromayor-entre-tresvalores.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\bin\Debug\net8.0\Numeromayor-entre-tresvalores.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\bin\Debug\net8.0\Numeromayor-entre-tresvalores.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\bin\Debug\net8.0\Numeromayor-entre-tresvalores.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\bin\Debug\net8.0\Numeromayor-entre-tresvalores.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\refint\Numeromayor-entre-tresvalores.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\Numeromayor-entre-tresvalores.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeromayor-entre-tresvalores\Numeromayor-entre-tresvalores\obj\Debug\net8.0\ref\Numeromayor-entre-tresvalores.dll

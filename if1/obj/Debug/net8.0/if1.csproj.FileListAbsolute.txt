@@ -1,0 +1,14 @@
+C:\Users\ramce\OneDrive\Documentos\rms\if1\bin\Debug\net8.0\if1.exe
+C:\Users\ramce\OneDrive\Documentos\rms\if1\bin\Debug\net8.0\if1.deps.json
+C:\Users\ramce\OneDrive\Documentos\rms\if1\bin\Debug\net8.0\if1.runtimeconfig.json
+C:\Users\ramce\OneDrive\Documentos\rms\if1\bin\Debug\net8.0\if1.dll
+C:\Users\ramce\OneDrive\Documentos\rms\if1\bin\Debug\net8.0\if1.pdb
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.dll
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\refint\if1.dll
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.pdb
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\if1.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Documentos\rms\if1\obj\Debug\net8.0\ref\if1.dll

@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\bin\Debug\net8.0\Tabla-de-multiplicar.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\bin\Debug\net8.0\Tabla-de-multiplicar.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\bin\Debug\net8.0\Tabla-de-multiplicar.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\bin\Debug\net8.0\Tabla-de-multiplicar.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\bin\Debug\net8.0\Tabla-de-multiplicar.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\refint\Tabla-de-multiplicar.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\Tabla-de-multiplicar.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Tabla-de-multiplicar\Tabla-de-multiplicar\obj\Debug\net8.0\ref\Tabla-de-multiplicar.dll

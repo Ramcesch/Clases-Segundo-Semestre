@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Positivo-negativo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB79DB7-E031-4E09-8297-D7DE660ED0B6}|Positivo-negativo\\Positivo-negativo.csproj|c:\\users\\ramce\\onedrive\\desktop\\clases-segundo-semestre\\ejercicios\\positivo-negativo\\positivo-negativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB79DB7-E031-4E09-8297-D7DE660ED0B6}|Positivo-negativo\\Positivo-negativo.csproj|solutionrelative:positivo-negativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Positivo-negativo\\Positivo-negativo\\Program.cs",
+              "RelativeDocumentMoniker": "Positivo-negativo\\Program.cs",
+              "ToolTip": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Positivo-negativo\\Positivo-negativo\\Program.cs",
+              "RelativeToolTip": "Positivo-negativo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:34:46.639Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

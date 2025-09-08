@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\bin\Debug\net8.0\Convertidor-dias-semanas.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\bin\Debug\net8.0\Convertidor-dias-semanas.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\bin\Debug\net8.0\Convertidor-dias-semanas.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\bin\Debug\net8.0\Convertidor-dias-semanas.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\bin\Debug\net8.0\Convertidor-dias-semanas.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\refint\Convertidor-dias-semanas.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\Convertidor-dias-semanas.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Convertidor-dias-semanas\Convertidor-dias-semanas\obj\Debug\net8.0\ref\Convertidor-dias-semanas.dll

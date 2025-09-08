@@ -1,0 +1,4 @@
+C:\Users\ramce\OneDrive\Documentos\rms\if2\obj\Debug\net8.0\if2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Documentos\rms\if2\obj\Debug\net8.0\if2.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Documentos\rms\if2\obj\Debug\net8.0\if2.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Documentos\rms\if2\obj\Debug\net8.0\if2.csproj.CoreCompileInputs.cache

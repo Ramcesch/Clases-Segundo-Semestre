@@ -1,0 +1,14 @@
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\bin\Debug\net8.0\Numeros del 1 al 10.exe
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\bin\Debug\net8.0\Numeros del 1 al 10.deps.json
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\bin\Debug\net8.0\Numeros del 1 al 10.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\bin\Debug\net8.0\Numeros del 1 al 10.dll
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\bin\Debug\net8.0\Numeros del 1 al 10.pdb
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.dll
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\refint\Numeros del 1 al 10.dll
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.pdb
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\Numeros del 1 al 10.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Ejercicios\Numeros del 1 al 10\Numeros del 1 al 10\obj\Debug\net8.0\ref\Numeros del 1 al 10.dll

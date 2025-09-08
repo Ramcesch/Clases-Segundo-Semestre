@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\bin\Debug\net8.0\Numeros-pares-impares.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\bin\Debug\net8.0\Numeros-pares-impares.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\bin\Debug\net8.0\Numeros-pares-impares.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\bin\Debug\net8.0\Numeros-pares-impares.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\bin\Debug\net8.0\Numeros-pares-impares.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\refint\Numeros-pares-impares.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\Numeros-pares-impares.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Numeros-pares-impares\Numeros-pares-impares\obj\Debug\net8.0\ref\Numeros-pares-impares.dll

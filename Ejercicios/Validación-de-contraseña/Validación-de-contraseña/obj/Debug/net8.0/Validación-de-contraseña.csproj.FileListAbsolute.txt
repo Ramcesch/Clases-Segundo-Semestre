@@ -1,0 +1,15 @@
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\bin\Debug\net8.0\Validación-de-contraseña.exe
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\bin\Debug\net8.0\Validación-de-contraseña.deps.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\bin\Debug\net8.0\Validación-de-contraseña.runtimeconfig.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\bin\Debug\net8.0\Validación-de-contraseña.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\bin\Debug\net8.0\Validación-de-contraseña.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.AssemblyInfoInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.AssemblyInfo.cs
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.csproj.CoreCompileInputs.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.sourcelink.json
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\refint\Validación-de-contraseña.dll
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.pdb
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\Validación-de-contraseña.genruntimeconfig.cache
+C:\Users\ramce\OneDrive\Desktop\Clases-Segundo-Semestre\Ejercicios\Validación-de-contraseña\Validación-de-contraseña\obj\Debug\net8.0\ref\Validación-de-contraseña.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Suma de los primeros N n\u00FAmeros naturales\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{554DAF3A-DC5B-4A62-89C9-76A9AFD77441}|Suma de los primeros N n\u00FAmeros naturales\\Suma de los primeros N n\u00FAmeros naturales.csproj|c:\\users\\ramce\\onedrive\\desktop\\clases-segundo-semestre\\ejercicios\\suma de los primeros n n\u00FAmeros naturales\\suma de los primeros n n\u00FAmeros naturales\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554DAF3A-DC5B-4A62-89C9-76A9AFD77441}|Suma de los primeros N n\u00FAmeros naturales\\Suma de los primeros N n\u00FAmeros naturales.csproj|solutionrelative:suma de los primeros n n\u00FAmeros naturales\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Suma de los primeros N n\u00FAmeros naturales\\Suma de los primeros N n\u00FAmeros naturales\\Program.cs",
+              "RelativeDocumentMoniker": "Suma de los primeros N n\u00FAmeros naturales\\Program.cs",
+              "ToolTip": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Suma de los primeros N n\u00FAmeros naturales\\Suma de los primeros N n\u00FAmeros naturales\\Program.cs",
+              "RelativeToolTip": "Suma de los primeros N n\u00FAmeros naturales\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T04:40:40.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

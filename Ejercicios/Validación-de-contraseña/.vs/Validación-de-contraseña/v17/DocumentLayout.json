@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Validaci\u00F3n-de-contrase\u00F1a\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC201B2-FF1B-4AB5-9798-BBE224036247}|Validaci\u00F3n-de-contrase\u00F1a\\Validaci\u00F3n-de-contrase\u00F1a.csproj|c:\\users\\ramce\\onedrive\\desktop\\clases-segundo-semestre\\ejercicios\\validaci\u00F3n-de-contrase\u00F1a\\validaci\u00F3n-de-contrase\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC201B2-FF1B-4AB5-9798-BBE224036247}|Validaci\u00F3n-de-contrase\u00F1a\\Validaci\u00F3n-de-contrase\u00F1a.csproj|solutionrelative:validaci\u00F3n-de-contrase\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Validaci\u00F3n-de-contrase\u00F1a\\Validaci\u00F3n-de-contrase\u00F1a\\Program.cs",
+              "RelativeDocumentMoniker": "Validaci\u00F3n-de-contrase\u00F1a\\Program.cs",
+              "ToolTip": "C:\\Users\\ramce\\OneDrive\\Desktop\\Clases-Segundo-Semestre\\Ejercicios\\Validaci\u00F3n-de-contrase\u00F1a\\Validaci\u00F3n-de-contrase\u00F1a\\Program.cs",
+              "RelativeToolTip": "Validaci\u00F3n-de-contrase\u00F1a\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:40:59.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
